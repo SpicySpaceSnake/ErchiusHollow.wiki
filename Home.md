@@ -1,7 +1,31 @@
 # Erchius Outbreak Official Wiki
-Intro here
+The universe was shaken with the return of the Ruin. In an instant, all eyes turned towards a single location, prompting the fastest responses from individuals and organizations alike that had ever been realized since the early days of galactic expansion. Everyone - whether malicious or sympathetic - had their resolve and endurance tested in that one moment.
+
+And yet, no attention was paid to one backstage actor, blatant in its actions yet buried behind the veil of a third party's greed. In the face of potential profits, even the strongest morals crumble before everyone's favorite galaxy-wide consumer chain. After all, what's a few hundred lives if one has the money to simply replace them?
+
+But all of that changes now.
+
+Fresh out of the shadows and determined to make their mark, the Quasar Initiative puts itself directly into the limelight - a final bastion against a universal threat, and the galaxy's only hope to save it from a grizzly purple fate. United, they spread only one message: that the erchius phage _can_ be stopped, and that they will not stand for the heinous cover-ups of the Letheia Corporation.
+
+However, they are but a speck in the grand scheme of things. Effectively operating as a startup and relying heavily on the fragmented research of the Ancients and a very limited selection of (thankfully quite generous) sponsors, they need all the help they can get. And you, curious little crystalline defect...
+
+...might just be exactly what they need.
 ***
-**Erchius Outbreak** is... desc here
+**Erchius Outbreak** is a rich lore-centric content mod that aims to fill the gaps left by the huge implications surrounding erchius - what it is, where it came from, and what exactly it's doing now - that were left almost completely unexplored by the base game. Whether you're invested in this mod's interpretation of the narrative blanks left behind, or just looking to amp up your playthroughs with a healthy dose of imaginative and powerful themed gear and worlds, this mod packs something for everyone with:
+* 3 new planet types, with new unique weather
+* 2 erchius-themed races, complete with unique ships and a custom SAIL appearance
+* The "Quasar Initiative" themed faction and associated modded outpost
+* An expansive secondary narrative serving as a counterpart to the main Ruin questline
+* Dozens of weapons and tools, and several new armor sets
+* Ancient, Erchius, and Quasar-themed cosmetics
+* A brand new racial progression system
+* Custom collection entries for the mod's unique monsters and bugs
+* New augments and a fifth EPP tier, along with a new multi-level hazard type
+* Several new NPCs to talk to and buy from
+* An expansive block and object list for the aspiring decorator
+* Mysterious new microdungeons
+* Challenging instance missions
+* And something that's not quite right...?
 
 ## Gameplay
 * The Player
