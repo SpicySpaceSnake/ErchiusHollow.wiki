@@ -24,7 +24,7 @@ And now, here you stand, at the brink of either apotheosis or extinction. Whethe
 * Custom collection entries for the mod's unique monsters and bugs
 * New augments and a fifth EPP tier, along with a new multi-level hazard type
 * Several new NPCs to talk to and buy from
-* An expansive block and object list for the aspiring decorator
+* An expansive block and object list for the aspiring or experienced builder
 * Mysterious new microdungeons
 * Challenging instance missions
 * And something that's not quite right...?
