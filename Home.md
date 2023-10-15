@@ -1,7 +1,7 @@
+# Erchius Outbreak Official Wiki
 Intro here
 
-# Erchius Outbreak
-is... desc here
+**Erchius Outbreak** is... desc here
 
 ## Gameplay
 * The Player
