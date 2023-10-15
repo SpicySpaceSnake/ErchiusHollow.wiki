@@ -18,7 +18,7 @@ However, they are but a speck in the grand scheme of things. Effectively operati
 * An expansive secondary narrative serving as a counterpart to the main Ruin questline
 * Dozens of weapons and tools, and several new armor sets
 * Ancient, Erchius, and Quasar-themed cosmetics
-* A brand new racial progression system
+* A racial progression system, unlocked by default for the mod's races and unlockable for everyone else
 * Custom collection entries for the mod's unique monsters and bugs
 * New augments and a fifth EPP tier, along with a new multi-level hazard type
 * Several new NPCs to talk to and buy from
