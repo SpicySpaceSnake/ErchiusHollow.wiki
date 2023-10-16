@@ -6,6 +6,6 @@
 
 ***
 
-**Official Links**
+Official Links
 > [Steam Workshop page](https://steamcommunity.com/app/211820/workshop/)<br/>
 > [ModWorkshop page](https://modworkshop.net/g/other)
