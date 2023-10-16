@@ -54,7 +54,7 @@ There is no fauna to encounter aside from Erchius Ghosts, which are deadly to pl
       </td>
       <td>
         <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="16"> Moonstone<br/>
-        <img src="" width="16"> <a href="https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Weather#Erchius-Meteorites">Glittering Moonrock</a><br/>
+        <img src="" width="16"> <a href="https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Glittering-Moonrock">Glittering Moonrock</a><br/>
         <img src="https://starbounder.org/mediawiki/images/b/b6/Erchius_Crystal.png" width="16"> Erchius Crystal
       </td>
       <td>
@@ -76,12 +76,19 @@ Lunar Tumors do not generate with any mini-biomes.
 
 ## Layers
 Space: [Erchius Asteroids](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Erchius-Asteroids)
+
 Atmosphere: Void
+
 Surface: **Lunar Tumor**
+
 Subsurface: [Lunar Tumor Underground](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Lunar-Tumor-Underground)
+
 Shallow Underground: Lunar Tumor Underground
+
 Mid Underground: Lunar Tumor Underground
+
 Deep Underground: Lunar Tumor Underground
+
 Core: Moon Core Layer, [Lunar Tumor Core](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Lunar-Tumor-Core)
 
 ## Weather
