@@ -77,19 +77,19 @@ Lunar Tumors do not generate with any mini-biomes.
 ## Layers
 Space: [Erchius Asteroids](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Erchius-Asteroids)
 
-Atmosphere: Void
+**Atmosphere:** Void
 
-Surface: **Lunar Tumor**
+**Surface:** _Lunar Tumor_
 
-Subsurface: [Lunar Tumor Underground](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Lunar-Tumor-Underground)
+**Subsurface:** [Lunar Tumor Underground](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Lunar-Tumor-Underground)
 
-Shallow Underground: Lunar Tumor Underground
+**Shallow Underground:** Lunar Tumor Underground
 
-Mid Underground: Lunar Tumor Underground
+**Mid Underground:** Lunar Tumor Underground
 
-Deep Underground: Lunar Tumor Underground
+**Deep Underground:** Lunar Tumor Underground
 
-Core: Moon Core Layer, [Lunar Tumor Core](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Lunar-Tumor-Core)
+**Core:** Moon Core Layer, [Lunar Tumor Core](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Lunar-Tumor-Core)
 
 ## Weather
 Weather on Lunar Tumors is either clear, luminous rain, dust storm, or erchius meteor shower. The probability for weather types is as follows:
