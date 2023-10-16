@@ -65,6 +65,7 @@ And now, here you stand, at the brink of either apotheosis or extinction. Whethe
 ## Universe
 * ![](https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/bookmarks/icons/ehr_tumormoon.png) [Planets](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Planets)
   * ![](https://starbounder.org/mediawiki/images/5/59/Biome_Nav_Icon.png) [Biomes](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Biomes)
+  * <img src="https://starbounder.org/mediawiki/images/5/5e/Rock_12.png" width="16"> [Layers](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Layers)
   * <img src="https://starbounder.org/mediawiki/images/d/d5/Drizzle.png" width="16"> [Weather](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Weather)
   * ![](https://github.com/SpicySpaceSnake/Spicebound/blob/main/items/generic/crafting/matteritem.png) [Dungeons](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Dungeons)
   * ![](https://starbounder.org/mediawiki/images/8/85/Structure_Nav_Icon.png) [Microdungeons](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Microdungeons)
