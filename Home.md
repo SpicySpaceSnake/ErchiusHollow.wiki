@@ -47,7 +47,7 @@ And now, here you stand, at the brink of either apotheosis or extinction. Whethe
   * ![](https://starbounder.org/mediawiki/images/2/2c/Weapon_Nav_Icon.png) [Weapons](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Weapons)
 * ![](https://starbounder.org/mediawiki/images/0/04/Block_Nav_Icon.png) [Blocks](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Blocks)
 * ![](https://github.com/SpicySpaceSnake/Spicebound/blob/main/items/generic/other/solidfuel.png) [Ores](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Ores)
-* ![](https://starbounder.org/mediawiki/images/c/c5/Object_Nav_Icon.png) [Objects](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Objects)
+* ![](https://starbounder.org/mediawiki/images/d/d6/Holiday_Nav_Icon.png) [Objects](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Objects)
   * ![](https://starbounder.org/mediawiki/images/7/72/Bed_Nav_Icon.png) [Beds](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Beds)
   * ![](https://starbounder.org/mediawiki/images/d/dc/Chair_Nav_Icon.png) [Chairs](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Chairs)
   * ![](https://starbounder.org/mediawiki/images/c/ce/Door_Nav_Icon.png) [Doors](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Doors)
@@ -65,6 +65,7 @@ And now, here you stand, at the brink of either apotheosis or extinction. Whethe
 ## Universe
 * ![](https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/bookmarks/icons/ehr_tumormoon.png) [Planets](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Planets)
   * ![](https://starbounder.org/mediawiki/images/5/59/Biome_Nav_Icon.png) [Biomes](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Biomes)
+  * <img src="https://starbounder.org/mediawiki/images/d/d5/Drizzle.png" width="16"> [Weather](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Weather)
   * ![](https://github.com/SpicySpaceSnake/Spicebound/blob/main/items/generic/crafting/matteritem.png) [Dungeons](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Dungeons)
   * ![](https://starbounder.org/mediawiki/images/8/85/Structure_Nav_Icon.png) [Microdungeons](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Microdungeons)
   * ![](https://starbounder.org/mediawiki/images/6/60/Village_Nav_Icon.png) [Villages](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Villages)
