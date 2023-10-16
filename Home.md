@@ -75,6 +75,7 @@ And now, here you stand, at the brink of either apotheosis or extinction. Whethe
 * ![](https://starbounder.org/mediawiki/images/3/31/NPC_Nav_Icon.png) [NPCs](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/NPCs)
   * ![](https://starbounder.org/mediawiki/images/6/63/Ship_Nav_Icon.png) [Crew](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Crew)
 * ![](https://starbounder.org/mediawiki/images/1/1d/Monster_Nav_Icon.png) [Monsters](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Monsters)
+  * <img src="https://starbounder.org/mediawiki/images/c/c3/Bunny_white.png" width="16"> [Critters](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Critters)
   * ![](https://starbounder.org/mediawiki/images/6/6c/Boss_Nav_Icon.png) [Bosses](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Bosses)
 * ![](https://starbounder.org/mediawiki/images/6/63/Ship_Nav_Icon.png) [Ships](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Ships)
   * ![](https://starbounder.org/mediawiki/images/e/ed/AI_Nav_Icon.png) [S.A.I.L.](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/SAIL)
