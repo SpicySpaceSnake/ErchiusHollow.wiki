@@ -1,4 +1,4 @@
-Erchius Outbreak Official Wiki
+**Erchius Outbreak Official Wiki**
 
 ***
 
