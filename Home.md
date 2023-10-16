@@ -31,10 +31,10 @@ And now, here you stand, at the brink of either apotheosis or extinction. Whethe
 
 ## Gameplay
 * ![](https://starbounder.org/mediawiki/images/7/79/Player_Nav_Icon.png) The Player
-  * ![](https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/statuses/erchiussickness2.png) [Status Effects](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Status_Effects)
-* ![](https://starbounder.org/mediawiki/images/7/74/Codex_Nav_Icon.png) [Getting Started](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Getting_Started)
+  * ![](https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/statuses/erchiussickness2.png) [Status Effects](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Status-Effects)
+* ![](https://starbounder.org/mediawiki/images/7/74/Codex_Nav_Icon.png) [Getting Started](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Getting-Started)
 * ![](https://starbounder.org/mediawiki/images/a/af/Crafting_Nav_Icon.png) [Crafting](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Crafting)
-  * ![](https://starbounder.org/mediawiki/images/2/24/Crafting_Stations_Nav_Icon.png) [Crafting Stations](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Crafting_Stations)
+  * ![](https://starbounder.org/mediawiki/images/2/24/Crafting_Stations_Nav_Icon.png) [Crafting Stations](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Crafting-Stations)
 * ![](https://starbounder.org/mediawiki/images/4/42/Quest_Nav_Icon.png) [Quests](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quests)
 * ![](https://starbounder.org/mediawiki/images/3/3a/Mechs_Menu_Icon.png) [Mechs](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Mechs)
 
@@ -51,12 +51,12 @@ And now, here you stand, at the brink of either apotheosis or extinction. Whethe
   * ![](https://starbounder.org/mediawiki/images/7/72/Bed_Nav_Icon.png) [Beds](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Beds)
   * ![](https://starbounder.org/mediawiki/images/d/dc/Chair_Nav_Icon.png) [Chairs](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Chairs)
   * ![](https://starbounder.org/mediawiki/images/c/ce/Door_Nav_Icon.png) [Doors](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Doors)
-  * ![](https://starbounder.org/mediawiki/images/9/99/Light_Nav_Icon.png) [Light Sources](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Light_Sources)
+  * ![](https://starbounder.org/mediawiki/images/9/99/Light_Nav_Icon.png) [Light Sources](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Light-Sources)
   * ![](https://starbounder.org/mediawiki/images/7/75/Table_Nav_Icon.png) [Tables](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Tables)
   * ![](https://starbounder.org/mediawiki/images/0/02/Storage_Nav_Icon.png) [Storage](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Storage)
-* ![](https://starbounder.org/mediawiki/images/6/6e/Collections_Nav_Icon.png) [Collections Library](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Collections_Library)
+* ![](https://starbounder.org/mediawiki/images/6/6e/Collections_Nav_Icon.png) [Collections Library](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Collections-Library)
   * ![](https://starbounder.org/mediawiki/images/1/1c/Pet_Nav_Icon.png) [Pets](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Pets)
-  * ![](https://starbounder.org/mediawiki/images/6/6c/Figures_Nav_Icon.png) [Action Figures](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Action_Figures)
+  * ![](https://starbounder.org/mediawiki/images/6/6c/Figures_Nav_Icon.png) [Action Figures](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Action-Figures)
   * ![](https://starbounder.org/mediawiki/images/4/45/Bugs_Nav_Icon.png) [Bugs](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Bugs)
   * ![](https://starbounder.org/mediawiki/images/9/9b/Food_Nav_Icon.png) [Food](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Food)
 * ![](https://starbounder.org/mediawiki/images/4/44/Tech_Nav_Icon.png) [Techs](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Techs)
@@ -77,4 +77,4 @@ And now, here you stand, at the brink of either apotheosis or extinction. Whethe
   * ![](https://starbounder.org/mediawiki/images/6/6c/Boss_Nav_Icon.png) [Bosses](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Bosses)
 * ![](https://starbounder.org/mediawiki/images/6/63/Ship_Nav_Icon.png) [Ships](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Ships)
   * ![](https://starbounder.org/mediawiki/images/e/ed/AI_Nav_Icon.png) [S.A.I.L.](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/SAIL)
-  * ![](https://starbounder.org/mediawiki/images/6/63/Ship_Nav_Icon.png) [Ship Upgrades](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Ship_Upgrades)
+  * ![](https://starbounder.org/mediawiki/images/6/63/Ship_Nav_Icon.png) [Ship Upgrades](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Ship-Upgrades)
