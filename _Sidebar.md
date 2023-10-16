@@ -7,5 +7,6 @@ Erchius Outbreak Official Wiki
 ***
 
 **Official Links**
-> [Steam Workshop page](https://steamcommunity.com/app/211820/workshop/)<br/>
+> [Steam Workshop page](https://steamcommunity.com/app/211820/workshop/)
+> 
 > [ModWorkshop page](https://modworkshop.net/g/other)
