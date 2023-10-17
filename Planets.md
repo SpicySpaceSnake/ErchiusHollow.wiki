@@ -2,6 +2,6 @@ Planets are the primary location of gameplay in Starbound. Erchius Outbreak adds
 
 | Planet | Tier | Star | Gravity | Size | Codename |
 | -  | :-: | - | :-: | - | - |
-| [Lunar Tumor](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Lunar-Tumor) | Unknown | Temperate, Radioactive, Frozen, Fiery | 50 | Very Small, Small | ehr_tumormoon |
-| [Erchius Deadworld](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Erchius-Deadworld) | 0 | Radioactive, Frozen, Fiery | 60 | Any | ehr_erchiusdeadworld |
-| [Erchius Glitterworld](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Erchius-Glitterworld) | Star Tier + 2 | Radioactive, Frozen, Fiery | 120 | Large | ehr_erchiusglitterworld |
+| ![](https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/bookmarks/icons/ehr_tumormoon.png) [Lunar Tumor](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Lunar-Tumor) | Unknown | Temperate, Radioactive, Frozen, Fiery | 50 | Very Small, Small | ehr_tumormoon |
+| ![](https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/bookmarks/icons/ehr_deadworld.png) [Erchius Deadworld](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Erchius-Deadworld) | 0 | Radioactive, Frozen, Fiery | 60 | Any | ehr_erchiusdeadworld |
+| ![](https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/bookmarks/icons/ehr_erchiusglitterworld.png) [Erchius Glitterworld](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Erchius-Glitterworld) | Star Tier + 2 | Radioactive, Frozen, Fiery | 120 | Large | ehr_erchiusglitterworld |
