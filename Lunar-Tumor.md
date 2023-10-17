@@ -10,7 +10,7 @@
       <td align="right">
           <b>Tier</b><br/>Unknown<br/><br/>
           <b>Stars</b><br/>Any<br/><br/>
-          <b>Hazards</b><br/><img src="https://starbounder.org/mediawiki/images/thumb/e/ea/Status_Airless.png/24px-Status_Airless.png" width="16"> Airless<br/><img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/statuses/erchiussickness2.png"> <a href=https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Pursued>Pursued</a><br/><br/>
+          <b>Hazards</b><br/><img src="https://starbounder.org/mediawiki/images/thumb/e/ea/Status_Airless.png/24px-Status_Airless.png" width="16"> Airless<br/><img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/statuses/ehr_erchiussickness2.png"> <a href=https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Pursued>Pursued</a><br/><br/>
           <b>Secondary Biomes</b><br/>None<br/><br/>
           <b>Mini Biomes</b><br/>None
       </td>
@@ -18,7 +18,7 @@
         <b>Weather</b><br/>
         <img src="https://starbounder.org/mediawiki/images/6/62/Clear.png" width="16"> Clear<br/>
         <img src="https://starbounder.org/mediawiki/images/4/4f/Glowingrain.png" width="16"> Luminous Rain<br/>
-        <img src="" width="16"> <a href="https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Weather#Erchius-Meteorites">Erchius Meteorites</a><br/>
+        <img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/cockpit/weather/ehr_erchiusmeteorstorm.png"> <a href="https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Weather#Erchius-Meteorites">Erchius Meteorites</a><br/>
         <img src="https://starbounder.org/mediawiki/images/b/b5/Duststorm.png" width="16"> Dust Storm<br/>
       </td>
     </tr>
@@ -50,12 +50,12 @@ There is no fauna to encounter aside from Erchius Ghosts, which are deadly to pl
   <tbody>
     <tr>
       <td>
-        <img src="https://starbounder.org/mediawiki/images/f/fc/Moondust.png" width="16"> Moondust
+        <img src="https://starbounder.org/mediawiki/images/c/c0/Moondust_Icon.png" width="16"> Moondust
       </td>
       <td>
-        <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="16"> Moonstone<br/>
-        <img src="" width="16"> <a href="https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Glittering-Moonrock">Glittering Moonrock</a><br/>
-        <img src="https://starbounder.org/mediawiki/images/b/b6/Erchius_Crystal.png" width="16"> Erchius Crystal
+        <img src="https://starbounder.org/mediawiki/images/2/2f/Moonstone_Icon.png" width="16"> Moonstone<br/>
+        <img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/_wiki/itemicon_glitteringmoonrock.png" width="16"> <a href="https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Glittering-Moonrock">Glittering Moonrock</a><br/>
+        <img src="https://starbounder.org/mediawiki/images/6/6f/Erchius_Crystal_Icon.png" width="16"> Erchius Crystal
       </td>
       <td>
         <img src="https://github.com/SpicySpaceSnake/Spicebound/raw/main/items/generic/other/solidfuel.png"> Crystal Erchius Fuel<br/>
@@ -114,7 +114,7 @@ Weather on Lunar Tumors is either clear, luminous rain, dust storm, or erchius m
     </tr>
     <tr>
       <td>
-        <img src="" width="16"> <a href="https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Weather#Erchius-Meteorites">Erchius Meteorites</a>
+        <img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/cockpit/weather/ehr_erchiusmeteorstorm.png" width="16"> <a href="https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Weather#Erchius-Meteorites">Erchius Meteorites</a>
       </td>
       <td>
         15%
@@ -148,7 +148,7 @@ Moons and Lunar Tumors only have one creature: Erchius Ghosts. These monsters ar
   <tbody align="center">
     <tr>
       <td>
-        <img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/_wiki/portrait_erchiusghost.png" width="128"><br/>Erchius Ghost
+        <img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/_wiki/portrait_erchiusghost.png"><br/>Erchius Ghost
       </td>
       <td>
         None
