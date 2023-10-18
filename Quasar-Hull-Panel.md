@@ -1,7 +1,7 @@
 <table align="center">
   <thead>
-    <tr>
-      <th colspan=2><img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/_wiki/itemicon_quasarhull.png"> Quasar Hull Panel</th>
+    <tr align="left">
+      <th colspan=2><img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/_wiki/itemicon_quasarhull.png"> Quasar Hull Panel<br/><blockquote>Block</blockquote></th>
     </tr>
   </thead>
   <tbody>
