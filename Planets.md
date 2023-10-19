@@ -35,7 +35,7 @@ Planets are the primary location of gameplay in Starbound. Erchius Outbreak adds
         Unknown
       </td>
       <td>
-        Radioactive, Frozen, Fiery<br/>Inner/Outer region
+        Temperate, Radioactive, Frozen, Fiery<br/>Any region
       </td>
       <td align="center">
         40
@@ -58,7 +58,7 @@ Planets are the primary location of gameplay in Starbound. Erchius Outbreak adds
         0
       </td>
       <td>
-        Temperate, Radioactive, Frozen, Fiery<br/>Any region
+        Radioactive, Frozen, Fiery<br/>Inner/Outer region
       </td>
       <td align="center">
         20
