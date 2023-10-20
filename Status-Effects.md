@@ -20,7 +20,7 @@ Players can be protected against some of these hazards with an appropriate EPP. 
   <tbody>
     <tr>
       <td><img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/statuses/ehr_erchiussickness2.png"> <a href=https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Pursued>Pursued</a></td>
-      <td>An enhanced variant of Spooked, found on all <a href="https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Lunar-Tumor">Lunar Tumors</a>. Draws an Erchius Ghost towards all players on the moon, regardless of whether or not they are holding erchius fuel - it will become even more aggressive should a player start doing so. The ghost cannot be killed, passes through blocks, and will drain player health extremely rapidly when nearby.</td>
+      <td>Found on all <a href="https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Lunar-Tumor">Lunar Tumors</a>. Draws unkillable Erchius Ghosts towards all players on the moon, regardless of whether or not they are holding erchius fuel. Drains player health extremely rapidly when a ghost is nearby.</td>
     </tr>
     <tr>
       <td><img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/statuses/ehr_ancientstatic.png"> <a href=https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Latent-Static>Latent Static</a></td>
