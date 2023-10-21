@@ -60,7 +60,7 @@ Erchius Outbreak adds a wide variety of blocks to the game to make up both its n
         <img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/_wiki/itemicon_quasarglassreinforced.png"> <a href=https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Reinforced-Quasar-Glass>Reinforced Quasar Glass</a>
       </td>
       <td>
-        -
+        <img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/_wiki/itemicon_quasarplate.png"> <a href=https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Plating>Quasar Plating</a>
       </td>
     </tr>
   </tbody>
