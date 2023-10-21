@@ -15,4 +15,6 @@
   </tbody>
 </table>
 
-**Quasar Flooring** is a construction block that is used almost entirely as the main floor block for the Quasar Station instance hub. The player can unlock it for crafting by following the [Quasar Construction](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction) questline.
+**Quasar Flooring** is a construction block that is used almost entirely as the main floor block for the Quasar Station instance hub.
+
+The player can unlock it for crafting by following the [Quasar Construction](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction) questline.
