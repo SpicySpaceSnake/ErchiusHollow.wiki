@@ -15,4 +15,6 @@
   </tbody>
 </table>
 
-**Quasar Support Beam** is a construction block found in the Quasar Station instance hub. The player can unlock it for crafting by following the [Quasar Construction](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction) questline.
+**Quasar Support Beam** is a construction block found in the Quasar Station instance hub.
+
+The player can unlock it for crafting by following the [Quasar Construction](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction) questline.
