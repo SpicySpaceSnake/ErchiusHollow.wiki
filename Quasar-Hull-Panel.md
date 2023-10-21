@@ -15,4 +15,6 @@
   </tbody>
 </table>
 
-**Quasar Hull Panel** is a sloped block that is used mostly as an exterior and framing block for the Quasar Station instance hub. The player can unlock it for crafting by following the [Quasar Construction](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction) questline.
+**Quasar Hull Panel** is a sloped block that is used mostly as an exterior and framing block for the Quasar Station instance hub.
+
+The player can unlock it for crafting by following the [Quasar Construction](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction) questline.
