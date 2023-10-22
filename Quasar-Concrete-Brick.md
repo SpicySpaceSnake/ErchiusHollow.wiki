@@ -10,7 +10,7 @@
       <td><img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/_wiki/blockmulti_quasarconcrete.png"></td>
     </tr>
     <tr>
-      <td colspan=2>Thick concrete bricks used by the Quasar Initiative as a basic foundation material.</td>
+      <td colspan=2>Thick concrete bricks used by<br/>the Quasar Initiative as a<br/>basic foundation material.</td>
     </tr>
   </tbody>
 </table>
