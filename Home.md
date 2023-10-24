@@ -54,7 +54,8 @@ This is the sole official wiki, maintained by me - SpiceSpaceSnake. While I enco
 * ![](https://starbounder.org/mediawiki/images/2/21/Vehicle_Nav_Icon.png) [Vehicles](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Vehicles)
 
 ## Universe
-* ![](https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/bookmarks/icons/ehr_tumormoon.png) [Planets](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Planets)
+* ![](https://starbounder.org/mediawiki/images/3/35/Star_Nav_Icon.png) [Stars](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Stars)
+  * ![](https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/bookmarks/icons/ehr_tumormoon.png) [Planets](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Planets)
   * ![](https://starbounder.org/mediawiki/images/5/59/Biome_Nav_Icon.png) [Biomes](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Biomes)
   * <img src="https://starbounder.org/mediawiki/images/5/5e/Rock_12.png" width="16"> [Layers](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Layers)
   * <img src="https://starbounder.org/mediawiki/images/d/d5/Drizzle.png" width="16"> [Weather](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Weather)
