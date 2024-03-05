@@ -37,7 +37,7 @@ This is the sole official wiki, maintained by me - SpiceSpaceSnake. While I enco
   * ![](https://starbounder.org/mediawiki/images/8/81/Tool_Nav_Icon.png) [Tools](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Tools)
   * ![](https://starbounder.org/mediawiki/images/2/2c/Weapon_Nav_Icon.png) [Weapons](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Weapons)
 * ![](https://starbounder.org/mediawiki/images/0/04/Block_Nav_Icon.png) [Blocks](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Blocks)
-* ![](https://github.com/SpicySpaceSnake/Spicebound/blob/main/items/generic/other/solidfuel.png) [Ores](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Ores)
+  * ![](https://github.com/SpicySpaceSnake/Spicebound/blob/main/items/generic/other/solidfuel.png) [Ores](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Ores)
 * ![](https://starbounder.org/mediawiki/images/d/d6/Holiday_Nav_Icon.png) [Objects](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Objects)
   * ![](https://starbounder.org/mediawiki/images/7/72/Bed_Nav_Icon.png) [Beds](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Beds)
   * ![](https://starbounder.org/mediawiki/images/d/dc/Chair_Nav_Icon.png) [Chairs](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Chairs)
