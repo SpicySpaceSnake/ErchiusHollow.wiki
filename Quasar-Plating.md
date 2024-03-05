@@ -1,7 +1,7 @@
 <table align="center">
   <thead>
     <tr align="left">
-      <th colspan=2><img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/_wiki/itemicon_quasarplating.png"> Quasar Plating<br/><blockquote>Block</blockquote></th>
+      <th colspan=2>Quasar Plating<br/><blockquote>Block</blockquote></th>
     </tr>
   </thead>
   <tbody>
