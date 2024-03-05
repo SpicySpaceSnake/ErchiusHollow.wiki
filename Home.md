@@ -22,7 +22,7 @@ This is the sole official wiki, maintained by me - SpiceSpaceSnake. While I enco
 
 ## Gameplay
 * ![](https://starbounder.org/mediawiki/images/7/79/Player_Nav_Icon.png) [The Player](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Player)
-  * ![](https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/statuses/erchiussickness2.png) [Status Effects](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Status-Effects)
+  * ![](https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/interface/statuses/ehr_erchiussickness2.png) [Status Effects](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Status-Effects)
 * ![](https://starbounder.org/mediawiki/images/7/74/Codex_Nav_Icon.png) [Getting Started](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Getting-Started)
 * ![](https://starbounder.org/mediawiki/images/a/af/Crafting_Nav_Icon.png) [Crafting](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Crafting)
   * ![](https://starbounder.org/mediawiki/images/2/24/Crafting_Stations_Nav_Icon.png) [Crafting Stations](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Crafting-Stations)
