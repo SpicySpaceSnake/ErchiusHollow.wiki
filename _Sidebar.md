@@ -1,4 +1,4 @@
-**Erchius Outbreak Official Wiki**<br/>
+### Erchius Outbreak Official Wiki<br/>
 > [Wiki homepage](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki)<br/>
 > [Release notes](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Release-Notes)<br/>
 
