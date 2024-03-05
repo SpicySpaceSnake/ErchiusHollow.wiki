@@ -1,7 +1,7 @@
 <table align="center">
   <thead>
     <tr align="left">
-      <th colspan=2><img src="https://github.com/SpicySpaceSnake/ErchiusHollow/blob/main/_wiki/itemicon_quasarsupport.png"> Quasar Support Beam<br/><blockquote>Block</blockquote></th>
+      <th colspan=2>Quasar Support Beam<br/><blockquote>Block</blockquote></th>
     </tr>
   </thead>
   <tbody>
