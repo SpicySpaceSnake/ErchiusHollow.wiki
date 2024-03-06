@@ -1,4 +1,4 @@
-# Erchius Outbreak Official Wiki
+# Erchius Epidemic Official Wiki
 
 <table align="center">
   <tbody>
@@ -14,7 +14,7 @@
   </tbody>
 </table>
 
-**Erchius Outbreak** is a rich, lore-centric content mod for Starbound that aims to fill the gaps left by the huge implications surrounding erchius - what it is, where it came from, and what exactly it's doing now - that were left almost completely unexplored by the base game.
+**Erchius Epidemic** is a rich, lore-centric content mod for Starbound that aims to fill the gaps left by the huge implications surrounding erchius - what it is, where it came from, and what exactly it's doing now - that were left almost completely unexplored by the base game.
 
 This is the sole official wiki, maintained by me - SpiceSpaceSnake. While I encourage you to uncover the mod's secrets on your own, I understand that things can be a bit hard to follow at times, and that some information is beyond the scope of what the mod would tell you. Or maybe you're just looking to spoil yourself; I don't judge, I do the same sometimes.
 
