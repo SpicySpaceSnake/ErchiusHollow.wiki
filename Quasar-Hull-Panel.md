@@ -15,6 +15,6 @@
   </tbody>
 </table>
 
-**Quasar Hull Panel** is a sloped block that is used mostly as an exterior and framing block in the [Phantom Frigate](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Phantom-Frigate) and many other Quasar-themed structures.
+Quasar Hull Panel is a construction block found in the [Phantom Frigate](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Phantom-Frigate) and many other Quasar-themed structures.
 
 It can be obtained by purchasing it from the [Quasar Engineer](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Engineer) after upgrading the Phantom Frigate to tier 2, or unlocked for manual crafting by completing [Quasar Construction I](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction-I).
