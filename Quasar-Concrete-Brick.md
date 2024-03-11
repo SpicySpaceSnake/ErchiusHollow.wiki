@@ -15,6 +15,6 @@
   </tbody>
 </table>
 
-**Quasar Concrete Brick** is a construction block found in the Quasar Station instance hub.
+**Quasar Concrete Brick** is a construction block found in the [Phantom Frigate](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Phantom-Frigate) and many other Quasar-themed structures.
 
-It can be obtained by purchasing it from the [Quasar Engineer](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Engineer) after upgrading the [Phantom Frigate](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Phantom-Frigate) to tier 2, or unlocked for manual crafting by completing [Quasar Construction I](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction-I).
+It can be obtained by purchasing it from the [Quasar Engineer](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Engineer) after upgrading the Phantom Frigate to tier 2, or unlocked for manual crafting by completing [Quasar Construction I](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction-I).
