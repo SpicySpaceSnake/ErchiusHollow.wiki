@@ -17,4 +17,4 @@
 
 **Quasar Flooring** is a construction block that is used almost entirely as the main floor block for the Quasar Station instance hub.
 
-The player can unlock it for crafting by following the [Quasar Construction](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction) questline.
+It can be obtained by purchasing it from the [Quasar Engineer](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Engineer) after upgrading the [Phantom Frigate](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Phantom-Frigate) to tier 2, or unlocked for manual crafting by completing [Quasar Construction I](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction-I).
