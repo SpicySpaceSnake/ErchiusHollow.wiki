@@ -15,6 +15,6 @@
   </tbody>
 </table>
 
-**Quasar Plating** is a construction block found in the Quasar Station instance hub.
+**Quasar Plating** is a construction block found in the [Phantom Frigate](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Phantom-Frigate) and many other Quasar-themed structures.
 
-It can be obtained by purchasing it from the [Quasar Engineer](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Engineer) after upgrading the [Phantom Frigate](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Phantom-Frigate) to tier 3, or unlocked for manual crafting by completing [Quasar Construction II](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction-II).
+It can be obtained by purchasing it from the [Quasar Engineer](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Engineer) after upgrading the Phantom Frigate to tier 3, or unlocked for manual crafting by completing [Quasar Construction II](https://github.com/SpicySpaceSnake/ErchiusHollow/wiki/Quasar-Construction-II).
